@@ -1,1 +1,1 @@
-* [Notas de desarrollo](PronIT-::-Notas-de-desarrollo)
+* [Notas de desarrollo](/pronit/pronit/wiki/PronIT-::-Notas-de-desarrollo)
