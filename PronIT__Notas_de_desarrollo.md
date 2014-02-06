@@ -1,1 +1,0 @@
-# PronIT - Notas de desarrollo
