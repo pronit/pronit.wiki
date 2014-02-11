@@ -30,3 +30,7 @@ El segundo ítem no parece ser importante, la entidad del contexto puede estar r
 
 La validación de que la Moneda sea la Moneda Legal Vigente de la Sociedad se puede hacer por comportamiento e incluso se podría tomar directamente de la Sociedad para evitar errores (hablando siempre de modelo y no de interfaz gráfica).
 
+### Status de la discusión
+
+* [_11/02/2014 - 04:43pm_] - **ABIERTA**
+
