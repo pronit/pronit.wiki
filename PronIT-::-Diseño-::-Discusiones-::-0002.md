@@ -19,7 +19,13 @@ Si bien este modelo es genérico, se propone solo a modo de inicio de la discusi
 
 ### Comentarios
 
+#### Primer análisis - [_11/02/2014 - 20:00_] - gcaseres
 
+El primer análisis que se hizo muestra que hace falta contemplar también el siguiente punto:
 
+ * Cada nivel administrativo maneja información distinta y la estructura de datos correspondiente a cada nivel debería estar bien definida.
+
+ 
 ### Status de la discusión
 
+* [_11/02/2014 - 20:00_] - **ABIERTA** - gcaseres
