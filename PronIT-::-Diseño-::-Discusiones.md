@@ -51,5 +51,20 @@ Ejemplo:
 
 Estados de discusión posibles:
 
- * ABIERTA - La discusión está en proceso de debate.
- * CERRADA: [CODIGO_DECISION] - El debate terminó y la decisión tomada se encuentra en el código especificado.
+ * `ABIERTA` - La discusión está en proceso de debate.
+ * `CERRADA: [CODIGO_DECISION]` - El debate terminó y la decisión tomada se encuentra en el código especificado.
+
+
+#### COMENTARIOS_O_REPLICAS_DE_LA_DISCUSION
+
+La plantilla para comentarios es la siguiente:
+
+```
+#### ASUNTO_COMENTARIO - [_FECHA_COMENTARIO - HORA_COMENTARIO_] - NOMBRE_USUARIO
+
+DETALLE_COMENTARIO
+
+#### ASUNTO_COMENTARIO - [_FECHA_COMENTARIO - HORA_COMENTARIO_] - NOMBRE_USUARIO
+
+DETALLE_COMENTARIO
+```
