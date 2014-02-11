@@ -8,12 +8,18 @@ Si bien en el contexto de la Provincia de Buenos Aires es común hablar de Pais-
 
 ### Propuesta
 
-Se propone un modelo en forma de árbol. Los nodos del árbol se denominan _Divisiones administrativas_
+Se propone un modelo en forma de árbol. Los nodos del árbol se denominan _Divisiones administrativas_ y la descripción de la división (país, provincia, comunidad autónoma, departamento) está dada por el _Nivel_.
+
+![Modelo](http://yuml.me/8126a7a5)
+
+Si bien este modelo es genérico, se propone solo a modo de inicio de la discusión ya que puede tener algunos problemas:
+
+ * No es posible expresar que una Entidad solo puede asociarse con un Nivel de división administrativa específico. Es decir si una entidad solo puede asociarse con una provincia, con este modelo solo es posible asociarla con algo de tipo DivisionAdministrativa y la validación habría que hacerla por comportamiento.
+
 
 ### Comentarios
 
 
 
 ### Status de la discusión
-
 
