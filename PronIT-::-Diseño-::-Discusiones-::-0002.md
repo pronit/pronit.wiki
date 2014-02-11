@@ -8,7 +8,7 @@ Si bien en el contexto de la Provincia de Buenos Aires es común hablar de Pais-
 
 ### Propuesta
 
-
+Se propone un modelo en forma de árbol. Los nodos del árbol se denominan _Divisiones administrativas_
 
 ### Comentarios
 
