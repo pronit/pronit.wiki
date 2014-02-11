@@ -4,6 +4,8 @@
 
 ## Esquema para generar una nueva discusión:
 
+Si se desea agregar una nueva discusión a la wiki, se deben respetar las siguientes indicaciones:
+
 ### Plantilla
 
 ```
