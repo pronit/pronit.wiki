@@ -1,3 +1,47 @@
 # Discusiones
 
  * [Discusión - 0001 - **ABIERTA**](/pronit/pronit/wiki/PronIT-::-Diseño-::-Discusiones-::-0001)
+
+## Esquema para generar una nueva discusión:
+
+### Plantilla
+
+```
+## Discusión CODIGO_DISCUSION
+
+### Contexto
+
+CONTEXTO_DE_LA_DISCUSION
+
+### Propuesta
+
+PROPUESTA_A_SER_DISCUTIDA
+
+### Status de la discusión
+
+STATUS_DE_LA_DISCUSION
+
+```
+
+### Leyenda de plantilla
+
+#### CODIGO_DISCUSION
+
+Valor numérico de 4 dígitos con ceros adelante. Ej. 0001, 0002, 0003...
+
+#### STATUS_DE_LA_DISCUSION
+
+Lista no numerada de los diferentes estados por los que pasa la discusión respetando el siguiente formato:
+
+```
+* [_FECHADISCUSION - HORA_DISCUSION_] - **ESTADO_DISCUSION**
+* [_FECHADISCUSION - HORA_DISCUSION_] - **ESTADO_DISCUSION**
+```
+
+Ejemplo:
+
+```
+* [_10/01/2014 - 23:35_] - **ABIERTA**
+* [_01/05/2014 - 20:17_] - **CERRADA: [CODIGO_DECISION]**
+```
+
