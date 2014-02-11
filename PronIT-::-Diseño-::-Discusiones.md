@@ -17,6 +17,10 @@ CONTEXTO_DE_LA_DISCUSION
 
 PROPUESTA_A_SER_DISCUTIDA
 
+### Comentarios
+
+COMENTARIOS_O_REPLICAS_DE_LA_DISCUSION
+
 ### Status de la discusión
 
 STATUS_DE_LA_DISCUSION
@@ -34,14 +38,18 @@ Valor numérico de 4 dígitos con ceros adelante. Ej. 0001, 0002, 0003...
 Lista no numerada de los diferentes estados por los que pasa la discusión respetando el siguiente formato:
 
 ```
-* [_FECHADISCUSION - HORA_DISCUSION_] - **ESTADO_DISCUSION**
-* [_FECHADISCUSION - HORA_DISCUSION_] - **ESTADO_DISCUSION**
+* [_FECHADISCUSION - HORA_DISCUSION_] - **ESTADO_DISCUSION** - NOMBRE_USUARIO
+* [_FECHADISCUSION - HORA_DISCUSION_] - **ESTADO_DISCUSION** - NOMBRE_USUARIO
 ```
 
 Ejemplo:
 
 ```
-* [_10/01/2014 - 23:35_] - **ABIERTA**
-* [_01/05/2014 - 20:17_] - **CERRADA: [CODIGO_DECISION]**
+* [_10/01/2014 - 23:35_] - **ABIERTA** - gcaseres
+* [_01/05/2014 - 20:17_] - **CERRADA: [CODIGO_DECISION]** - ldelia
 ```
 
+Estados de discusión posibles:
+
+ * ABIERTA - La discusión está en proceso de debate.
+ * CERRADA: [CODIGO_DECISION] - El debate terminó y la decisión tomada se encuentra en el código especificado.
