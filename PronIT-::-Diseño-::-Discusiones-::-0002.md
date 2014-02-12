@@ -26,6 +26,7 @@ El primer análisis que se hizo muestra que hace falta contemplar también el si
  * Cada nivel administrativo maneja información distinta y la estructura de datos correspondiente a cada nivel debería estar bien definida.
 
  
+ 
 ### Status de la discusión
 
 * [_11/02/2014 - 20:00_] - **ABIERTA** - gcaseres
