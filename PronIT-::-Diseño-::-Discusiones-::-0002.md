@@ -25,7 +25,25 @@ El primer análisis que se hizo muestra que hace falta contemplar también el si
 
  * Cada nivel administrativo maneja información distinta y la estructura de datos correspondiente a cada nivel debería estar bien definida.
 
- 
+
+#### Segundo análisis - [_13/02/2014 - 17:00_] - gcaseres
+
+Luego de varias iteraciones se resolvió lo siguiente:
+
+ * El problema de las diferentes estructuras de datos según el nivel de división administrativa se resuelve generando Bundles específicos para cada País. (Bundles de localización). 
+
+ * Se propone que el core tenga una clase "DivisionAdministrativa" de la cual pueden heredar las divisiones administrativas definidas en los Bundles de localización.
+
+ * Se entiende por "DivisionAdministrativa" a todas aquellas divisiones administrativas que contiene un País. Por este motivo, la clase "Pais" corresponde también al core.
+
+ Hasta el momento se propone el siguiene boceto de modelo:
+
+![Modelo](http://yuml.me/f15f6069)
+
+
+ Notar que las clases concretas que heredan de DivisionAdministrativa (DivAdmin) deberán estar definidas en el Bundle específico de la localización.
+
+ Es importante tener en cuenta la necesidad del método `getNivel()`. El objetivo de este método es devolver
  
 ### Status de la discusión
 
