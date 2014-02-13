@@ -38,13 +38,13 @@ Luego de varias iteraciones se resolvió lo siguiente:
 
  Hasta el momento se propone el siguiene boceto de modelo:
 
-![Modelo](http://yuml.me/f15f6069)
+![Modelo](http://yuml.me/87d99c57)
 
 
  Notar que las clases concretas que heredan de DivisionAdministrativa (DivAdmin) deberán estar definidas en el Bundle específico de la localización.
 
- Es importante tener en cuenta la necesidad del método `getNivel()`. El objetivo de este método es devolver
- 
+ Es importante destacar que el método `getNivel` de DivAdmin es abstracto y que debe ser implementado por las diferentes divisiones adminsitrativas definidas en los bundles de localización. Se espera entonces que cada clase correspondiente a cada división administrativa es capaz de devolver el nivel en que se encuentra en la jerarquía de divisiones de cada localización (país).
+
 ### Status de la discusión
 
 * [_11/02/2014 - 20:00_] - **ABIERTA** - gcaseres
