@@ -35,3 +35,4 @@ La validación de que la Moneda sea la Moneda Legal Vigente de la Sociedad se pu
 ### Status de la discusión
 
 * [_11/02/2014 - 16:43_] - **ABIERTA** - gcaseres
+* [_13/02/2014 - 18:00_] - **CERRADA: [[0001](/pronit/pronit/wiki/PronIT-::-Diseño-::-Decisiones-::-0001)]** - gcaseres
