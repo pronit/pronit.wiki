@@ -48,3 +48,4 @@ Luego de varias iteraciones se resolvió lo siguiente:
 ### Status de la discusión
 
 * [_11/02/2014 - 20:00_] - **ABIERTA** - gcaseres
+* [_13/02/2014 - 18:00_] - **CERRADA** - gcaseres
