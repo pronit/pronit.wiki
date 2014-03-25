@@ -1,7 +1,8 @@
 # Discusiones
 
- * [Discusión - 0001 - **CERRADA**](/pronit/pronit/wiki/PronIT-::-Diseño-::-Discusiones-::-0001)
- * [Discusión - 0002 - **ABIERTA**](/pronit/pronit/wiki/PronIT-::-Diseño-::-Discusiones-::-0002)
+ * [Discusión - 0001 - **CERRADA**](/pronit/pronit/wiki/PronIT-::-Diseño-::-Discusiones-::-0001) - Relaciones N-M
+ * [Discusión - 0002 - **ABIERTA**](/pronit/pronit/wiki/PronIT-::-Diseño-::-Discusiones-::-0002) - Modelo de regiones geográficas
+ * [Discusión - 0003 - **ABIERTA**](/pronit/pronit/wiki/PronIT-::-Diseño-::-Discusiones-::-0003) - Modelo de operaciones parametrizables
 
 ## Esquema para generar una nueva discusión:
 
