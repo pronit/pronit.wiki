@@ -8,3 +8,9 @@ Por ejemplo, que el usuario pueda definir la manera en que se calcula un impuest
 Está claro que el punto mas alto al que se puede llegar está relacionado con la posibilidad de implementar un lenguaje de scripting que permita al usuario definir el comportamiento de las operaciones programando.
 
 ### Propuesta
+
+Se proponen dos alternativas:
+
+1. Definir un modelo de clases capaz de permitir la personalización del comportamiento de una operación. Este modelo debería permitir especificar parámetros de entrada/salida, tipos de datos, y funciones atómicas que deberían poder invocar las operaciones.
+
+2. Utilizar un lenguaje de scripting (puede ser el mismo PHP ejecutado en un sandbox).
