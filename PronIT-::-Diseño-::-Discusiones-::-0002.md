@@ -45,7 +45,20 @@ Luego de varias iteraciones se resolvió lo siguiente:
 
  Es importante destacar que el método `getNivel` de DivAdmin es abstracto y que debe ser implementado por las diferentes divisiones adminsitrativas definidas en los bundles de localización. Se espera entonces que cada clase correspondiente a cada división administrativa es capaz de devolver el nivel en que se encuentra en la jerarquía de divisiones de cada localización (país).
 
+#### Tercer análisis - [_13/02/2014 - 17:00_] - gcaseres
+
+Se realizó el análisis de un modelo basado en metadatos para simplificar y generalizar cuestiones relacionadas con la definición de estructuras de datos específicas por regionalización o parametrización por parte del usuario.
+
+Se define hasta el momento un esquema de metadatos especificado en: **TODO: Definir link**.
+
+Para este caso específico toma como base el concepto de División Administrativa, sin embargo la localización de cada estructura de datos queda definida en forma de datos, y no en forma de clases especificadas por nuevos Bundles.
+
+El principal motivo de esta decisión tiene que ver con inconvenientes relacionados con ver los Bundles como componentes "pluggables". La definición estándar de Symfony para los Bundles, ve a los mismos como módulos dependientes entre sí que no pueden ser agregados o quitados sin tener un impacto sobre el sistema.
+
+Si bien el acceso/consulta de los metadatos es mas complejo que el acceso a propiedades comunes de un objeto, esta solución es mucho mas genérica y estas complejidades pueden ser encapsuladas según corresponda.
+
 ### Status de la discusión
 
 * [_11/02/2014 - 20:00_] - **ABIERTA** - gcaseres
 * [_13/02/2014 - 18:00_] - **CERRADA: [[0002](/pronit/pronit/wiki/PronIT-::-Diseño-::-Decisiones-::-0002)]** - gcaseres
+* [_25/03/2014 - 13:00_] - **ABIERTA** - gcaseres
